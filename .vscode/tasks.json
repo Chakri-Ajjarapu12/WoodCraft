@@ -1,0 +1,59 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Stop PID 11960",
+			"type": "shell",
+			"command": "taskkill",
+			"args": [
+				"/PID",
+				"11960",
+				"/F",
+				"&",
+				"if",
+				"not",
+				"exist",
+				"...",
+				"echo"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Stop WoodCraft PID 11960",
+			"type": "shell",
+			"command": "taskkill.exe",
+			"args": [
+				"/PID",
+				"11960",
+				"/F"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Stop WoodCraft PID 11960 only",
+			"type": "shell",
+			"command": "C:\\Windows\\System32\\taskkill.exe",
+			"args": [
+				"/PID",
+				"11960",
+				"/F"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Confirm WoodCraft PID 11960 stopped",
+			"type": "shell",
+			"command": "C:\\Windows\\System32\\tasklist.exe",
+			"args": [
+				"/FI",
+				"PID eq 11960"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
